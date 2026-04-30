@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Heritage Tools 品牌故事 — 從一把扳手到一支鑿子，每件工具背後都有一段職人的堅持。">
+    <title>品牌故事 — Heritage Tools</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">LOGO</div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu">
+                <a href="../index/index.html">首頁</a>
+                <a href="../about/about.html" class="active">品牌故事</a>
+
+                <div class="nav-dropdown">
+                    <a href="../Product/product.html" class="nav-dropdown-trigger">商品</a>
+                    <div class="nav-dropdown-menu">
+                        <a href="../Product/product.html">所有商品</a>
+                        <a href="../Product/product.html?category=hand-tools">手工具</a>
+                        <a href="../Product/product.html?category=power-tools">電動工具</a>
+                        <a href="../Product/product.html?category=workwear">工作配件</a>
+                        <a href="../Product/product.html?category=storage">收納整理</a>
+                    </div>
+                </div>
+
+                <a href="#footer">聯絡我們</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="#">搜尋</a>
+                <a href="#">會員</a>
+                <a href="#">購物車 (0)</a>
+            </div>
+        </div>
+
+        <div class="mobile-drawer" id="mobileDrawer">
+            <div class="mobile-drawer-inner">
+                <a href="../index/index.html" class="drawer-link">首頁</a>
+                <a href="../about/about.html" class="drawer-link active">品牌故事</a>
+
+                <div class="drawer-dropdown">
+                    <button class="drawer-dropdown-toggle" id="drawerDropdownToggle" type="button">
+                        商品分類
+                        <span class="drawer-arrow">⌄</span>
+                    </button>
+
+                    <div class="drawer-submenu" id="drawerSubmenu">
+                        <a href="../Product/product.html" class="drawer-sublink">所有商品</a>
+                        <a href="../Product/product.html?category=hand-tools" class="drawer-sublink">手工具</a>
+                        <a href="../Product/product.html?category=power-tools" class="drawer-sublink">電動工具</a>
+                        <a href="../Product/product.html?category=workwear" class="drawer-sublink">工作配件</a>
+                        <a href="../Product/product.html?category=storage" class="drawer-sublink">收納整理</a>
+                    </div>
+                </div>
+
+                <a href="#footer" class="drawer-link">聯絡我們</a>
+
+                <div class="mobile-drawer-icons">
+                    <a href="#">搜尋</a>
+                    <a href="#">會員</a>
+                    <a href="#">購物車 (0)</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="about-page">
+
+        <!-- ABOUT HERO -->
+        <section class="about-hero">
+            <div class="about-hero-container">
+                <div class="about-hero-image">
+                    <img src="https://media.istockphoto.com/id/495378164/photo/garage-workshop-3d-rendering.jpg?s=612x612&w=0&k=20&c=JZ09NiPNJBa3zvivHU7mQWozsokAqGetrE6eySkeKhk=" alt="Heritage 工坊">
+                </div>
+                <div class="about-hero-text">
+                    <span class="kicker">OUR STORY</span>
+                    <h1>From hand<br>to legacy.</h1>
+                    <p>Heritage Tools 創立於 2024 年，源自一個簡單的念頭——好工具不該是一次性消耗品。我們從台灣在地工廠出發，挑選真正耐用、可維修、能傳承的工具，為每一位重視手感與品質的職人服務。</p>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">2024</span>
+                            <span class="stat-label">Founded</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">200+</span>
+                            <span class="stat-label">SKUs</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">12</span>
+                            <span class="stat-label">Partners</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STORY GALLERY — 黑底反白 -->
+        <section class="about-story-section">
+            <div class="about-story-container">
+                <div class="story-header">
+                    <h2>The workshop.</h2>
+                    <p>BEHIND THE SCENES</p>
+                </div>
+                <div class="story-gallery-grid">
+                    <div class="story-gallery-item" data-num="01">
+                        <img src="https://media.istockphoto.com/id/1067496776/photo/top-view-of-drill-tool-and-another-equipment-on-wood-table-furniture-assembly-improvement-or.jpg?s=612x612&w=0&k=20&c=pW5vu2TK9yaOvqLG8jktB59DRIvVdr6eAVnI72RwPPI=" alt="工坊一隅">
+                    </div>
+                    <div class="story-gallery-item" data-num="02">
+                        <img src="https://media.istockphoto.com/id/596042932/photo/set-of-hand-various-work-tools-on-grey-background.jpg?s=612x612&w=0&k=20&c=Tpz6mmcCZs_tVPd_yq0lmDvPqkvp0Zo5XMWpICP6rZk=" alt="鍛造現場">
+                    </div>
+                    <div class="story-gallery-item" data-num="03">
+                        <img src="https://media.istockphoto.com/id/1368381838/photo/universal-tool-set-for-car-repair-close-up-background.jpg?s=612x612&w=0&k=20&c=WCJXT3mWs47TC4Q4_ZLM4HIU7_w0buH0Yd8LL9EI29g=" alt="品管細節">
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- BRAND VALUES -->
+        <section class="brand-values">
+            <div class="section-title">
+                <h2>Core values</h2>
+                <p>WHAT WE STAND FOR</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-item">
+                    <span class="value-num">01</span>
+                    <h3>Built to last</h3>
+                    <p>選用工業級鉻釩鋼與耐磨複合材，所有手工具享終身保固，壞了我們修，不再是換新。</p>
+                </div>
+                <div class="value-item">
+                    <span class="value-num">02</span>
+                    <h3>Made by hand</h3>
+                    <p>與台灣在地老師傅合作，每一道工序都看得見手工痕跡，這是機械量產給不了的溫度。</p>
+                </div>
+                <div class="value-item">
+                    <span class="value-num">03</span>
+                    <h3>For real makers</h3>
+                    <p>我們的產品不為展示而生，而是為每一個願意動手做的人準備——從職業師傅到週末木工。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DETAIL ROW -->
+        <section class="about-detail">
+            <div class="detail-row">
+                <div class="detail-img">
+                    <img src="https://media.istockphoto.com/id/1347150429/photo/professional-mechanic-working-on-the-engine-of-the-car-in-the-garage.jpg?s=612x612&w=0&k=20&c=5zlDGgLNNaWsp_jq_L1AsGT85wrzpdl3kVH-75S-zTU=" alt="工藝細節">
+                </div>
+                <div class="detail-content">
+                    <span class="kicker">CRAFTSMANSHIP</span>
+                    <h2>The details<br>you don't see.</h2>
+                    <p>從鋼材的熱處理曲線到握把的人因設計，從螺紋的精度到塗裝的耐磨度——這些看不見的細節，才是一把好工具的靈魂。</p>
+                    <p>我們相信，真正的好工具不是來自漂亮的外觀，而是來自每一個不被妥協的選擇。</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="footer" class="footer-main">
+        <div class="footer-top-container">
+            <div class="footer-logo-box">
+                <div class="footer-logo-square">LOGO</div>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-column">
+                    <h4>Heritage Tools</h4>
+                    <p>為每一位職人挑選工具，傳承耐用、可修、可用一輩子的工藝精神。</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index/index.html">首頁</a></li>
+                        <li><a href="../about/about.html">品牌故事</a></li>
+                        <li><a href="../Product/product.html">所有商品</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Line</a></li>
+                        <li><a href="#">Facebook</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Service</h4>
+                    <p>service@heritage.com</p>
+                    <p>02-1234-5678</p>
+                    <p>週一至週五 09:00 - 18:00</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Heritage Tools. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const drawerDropdownToggle = document.getElementById('drawerDropdownToggle');
+        const drawerSubmenu = document.getElementById('drawerSubmenu');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mobileDrawer.classList.toggle('active');
+            const isExpanded = menuToggle.classList.contains('active');
+            menuToggle.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
+        });
+
+        drawerDropdownToggle.addEventListener('click', () => {
+            drawerDropdownToggle.classList.toggle('active');
+            drawerSubmenu.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

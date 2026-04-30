@@ -1,0 +1,403 @@
+/* =========================================
+   Index Page
+   ========================================= */
+
+/* Hero — 左右分割，取代原本香氛版的滿版輪播 */
+.hero-section {
+  border-bottom: 1px solid var(--border-line);
+  background: var(--bg-page);
+}
+
+.hero-container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-7) var(--space-4);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.hero-content { max-width: 480px; }
+
+.hero-content .kicker { margin-bottom: var(--space-3); }
+
+.hero-content h1 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-3);
+}
+
+.hero-content h1 .accent { color: var(--accent); }
+
+.hero-content > p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-4);
+  max-width: 420px;
+}
+
+.hero-meta {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border-line);
+  border-bottom: 1px solid var(--border-line);
+}
+
+.hero-meta-item {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero-meta-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+  letter-spacing: 0.02em;
+}
+
+.hero-meta-item span { color: var(--text-secondary); }
+
+.hero-cta-row {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.hero-image {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: var(--color-steel);
+  border: 1px solid var(--border-line);
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-image::after {
+  content: "EST. 2026";
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--color-paper);
+  background: var(--color-ink);
+  padding: 6px 10px;
+}
+
+.hero-slider {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  animation: heroSlide 12s infinite;
+}
+
+.hero-slider img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes heroSlide {
+  0% { transform: translateX(0%); }
+  30% { transform: translateX(0%); }
+
+  35% { transform: translateX(-100%); }
+  65% { transform: translateX(-100%); }
+
+  70% { transform: translateX(-200%); }
+  95% { transform: translateX(-200%); }
+
+  100% { transform: translateX(0%); }
+}
+
+/* =========================================
+   Manifesto — 黑底反白宣言區（香氛版沒有）
+   ========================================= */
+.manifesto {
+  background: var(--color-ink);
+  color: var(--text-inverse);
+  padding: var(--space-7) var(--space-4);
+}
+
+.manifesto-container {
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.manifesto .kicker { color: var(--accent); margin-bottom: var(--space-3); }
+
+.manifesto h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(28px, 4vw, 44px);
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--text-inverse);
+  margin-bottom: var(--space-4);
+}
+
+.manifesto p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--color-paper-dark);
+  margin: 0;
+}
+
+/* =========================================
+   Specs Strip — 4 個工法／材質規格
+   ========================================= */
+.specs-strip {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-7) var(--space-4) 0;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border-line);
+}
+
+.spec-item {
+  padding: var(--space-4) var(--space-3);
+  border-right: 1px solid var(--border-line);
+  background: var(--bg-surface);
+}
+
+.spec-item:last-child { border-right: none; }
+
+.spec-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  margin-bottom: var(--space-3);
+  display: block;
+}
+
+.spec-item h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.spec-item p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* =========================================
+   Featured Products
+   ========================================= */
+.featured-section {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-7) var(--space-4) 0;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.product-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-line);
+  transition: transform 0.25s, background 0.25s;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover { transform: translateY(-4px); }
+
+.card-img-wrapper {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-line);
+  background: var(--color-steel);
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.product-card:hover .card-img-wrapper img { transform: scale(1.04); }
+
+.card-body {
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-tag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.card-body h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.card-body > p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-3);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border-line);
+}
+
+.price {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.view-link {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  transition: color 0.2s;
+}
+
+.product-card:hover .view-link { color: var(--accent); }
+
+/* =========================================
+   Category Section
+   ========================================= */
+.category-section {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-7) var(--space-4) 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 1px solid var(--border-line);
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border-line);
+  background: var(--bg-surface);
+  transition: background 0.25s;
+  position: relative;
+}
+
+.category-item:last-child { border-right: none; }
+.category-item:hover { background: var(--color-paper-dark); }
+
+.category-item img {
+  aspect-ratio: 1;
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-line);
+}
+
+.category-label {
+  padding: var(--space-3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.category-label::after {
+  content: "→";
+  font-family: var(--font-mono);
+  color: var(--accent);
+  transition: transform 0.2s;
+}
+
+.category-item:hover .category-label::after { transform: translateX(4px); }
+
+/* =========================================
+   Responsive
+   ========================================= */
+@media (max-width: 960px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding: var(--space-5) var(--space-3);
+  }
+  .hero-image { aspect-ratio: 4/3; max-height: 400px; }
+  .hero-meta { gap: var(--space-3); flex-wrap: wrap; }
+
+  .specs-grid, .category-grid { grid-template-columns: repeat(2, 1fr); }
+  .spec-item:nth-child(2), .category-item:nth-child(2) { border-right: none; }
+  .spec-item:nth-child(1), .spec-item:nth-child(2) { border-bottom: 1px solid var(--border-line); }
+  .category-item:nth-child(1), .category-item:nth-child(2) { border-bottom: 1px solid var(--border-line); }
+
+  .featured-grid { grid-template-columns: 1fr; gap: var(--space-3); }
+
+  .specs-strip, .featured-section, .category-section {
+    padding: var(--space-5) var(--space-3) 0;
+  }
+  .manifesto { padding: var(--space-5) var(--space-3); }
+}
+
+@media (max-width: 480px) {
+  .specs-grid, .category-grid { grid-template-columns: 1fr; }
+  .specs-grid .spec-item,
+  .category-grid .category-item {
+    border-right: none;
+    border-bottom: 1px solid var(--border-line);
+  }
+  .specs-grid .spec-item:last-child,
+  .category-grid .category-item:last-child { border-bottom: none; }
+}
