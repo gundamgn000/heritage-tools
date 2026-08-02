@@ -1,283 +1,262 @@
 <!DOCTYPE html>
+
 <html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Heritage Tools — 為每一位職人挑選工具。從手工具到電動工具，每件都經得起時間考驗。">
-    <meta property="og:title" content="Heritage Tools — Built to Last">
-    <meta property="og:description" content="工匠級工具，傳承職人精神。">
-    <title>Heritage Tools — Built to Last</title>
-    <link rel="stylesheet" href="../css/base.css">
-    <link rel="stylesheet" href="../css/index.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Heritage Tools — 為每一位職人挑選工具。從手工具到電動工具，每件都經得起時間考驗。" name="description"/>
+<meta content="Heritage Tools — Built to Last" property="og:title"/>
+<meta content="工匠級工具，傳承職人精神。" property="og:description"/>
+<title>Heritage Tools — Built to Last</title>
+<link href="../css/base.css" rel="stylesheet"/>
+<link href="../css/index.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 </head>
-
 <body>
-
-    <header class="header">
-        <div class="header-container">
-            <a href="../index/index.html" class="logo">
-                <img src="../assets/logo/logo.png" alt="Brand Logo">
-            </a>
-
-            <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <nav class="nav-menu">
-                <a href="../index/index.html" class="active">首頁</a>
-                <a href="../about/about.html">品牌故事</a>
-
-                <div class="nav-dropdown">
-                    <a href="../Product/product.html" class="nav-dropdown-trigger">商品</a>
-                    <div class="nav-dropdown-menu">
-                        <a href="../Product/product.html">所有商品</a>
-                        <a href="../Product/product.html?category=hand-tools">手工具</a>
-                        <a href="../Product/product.html?category=power-tools">電動工具</a>
-                        <a href="../Product/product.html?category=workwear">工作配件</a>
-                        <a href="../Product/product.html?category=storage">收納整理</a>
-                    </div>
-                </div>
-
-                <a href="#footer">聯絡我們</a>
-            </nav>
-
-            <div class="nav-icons">
-                <a href="#">搜尋</a>
-                <a href="#">會員</a>
-                <a href="#">購物車 (0)</a>
-            </div>
-        </div>
-
-        <div class="mobile-drawer" id="mobileDrawer">
-            <div class="mobile-drawer-inner">
-                <a href="../index/index.html" class="drawer-link active">首頁</a>
-                <a href="../about/about.html" class="drawer-link">品牌故事</a>
-
-                <div class="drawer-dropdown">
-                    <button class="drawer-dropdown-toggle" id="drawerDropdownToggle" type="button">
+<header class="header">
+<div class="header-container">
+<a class="logo" href="../index/index.html">
+<img alt="Brand Logo" src="../assets/logo/logo.png"/>
+</a>
+<button aria-expanded="false" aria-label="開啟選單" class="menu-toggle" id="menuToggle">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="nav-menu">
+<a class="active" href="../index/index.html">首頁</a>
+<a href="../about/about.html">品牌故事</a>
+<div class="nav-dropdown">
+<a class="nav-dropdown-trigger" href="../Product/product.html">商品</a>
+<div class="nav-dropdown-menu">
+<a href="../Product/product.html">所有商品</a>
+<a href="../Product/product.html?category=hand-tools">手工具</a>
+<a href="../Product/product.html?category=power-tools">電動工具</a>
+<a href="../Product/product.html?category=workwear">工作配件</a>
+<a href="../Product/product.html?category=storage">收納整理</a>
+</div>
+</div>
+<a href="#footer">聯絡我們</a>
+</nav>
+<div class="nav-icons">
+<a href="#">搜尋</a>
+<a href="#">會員</a>
+<a href="#">購物車 (0)</a>
+</div>
+</div>
+<div class="mobile-drawer" id="mobileDrawer">
+<div class="mobile-drawer-inner">
+<a class="drawer-link active" href="../index/index.html">首頁</a>
+<a class="drawer-link" href="../about/about.html">品牌故事</a>
+<div class="drawer-dropdown">
+<button class="drawer-dropdown-toggle" id="drawerDropdownToggle" type="button">
                         商品分類
                         <span class="drawer-arrow">⌄</span>
-                    </button>
+</button>
+<div class="drawer-submenu" id="drawerSubmenu">
+<a class="drawer-sublink" href="../Product/product.html">所有商品</a>
+<a class="drawer-sublink" href="../Product/product.html?category=hand-tools">手工具</a>
+<a class="drawer-sublink" href="../Product/product.html?category=power-tools">電動工具</a>
+<a class="drawer-sublink" href="../Product/product.html?category=workwear">工作配件</a>
+<a class="drawer-sublink" href="../Product/product.html?category=storage">收納整理</a>
+</div>
+</div>
+<a class="drawer-link" href="#footer">聯絡我們</a>
+<div class="mobile-drawer-icons">
+<a href="#">搜尋</a>
+<a href="#">會員</a>
+<a href="#">購物車 (0)</a>
+</div>
+</div>
+</div>
+</header>
+<!-- HERO — 左右分割 -->
+<section class="hero-section">
+<div class="hero-container">
+<div class="hero-content">
+<span class="kicker">EST. 2026 — TAIWAN</span>
+<h1>Built<br/>to <span class="accent">Last.</span></h1>
+<p>為每一位職人挑選工具，從第一次握起到傳給下一代。我們精選工匠級耐用品，從手工具到電動工具，每件都經得起時間考驗。</p>
+<div class="hero-meta">
+<div class="hero-meta-item">
+<strong>10+</strong>
+<span>Years warranty</span>
+</div>
+<div class="hero-meta-item">
+<strong>200+</strong>
+<span>Curated tools</span>
+</div>
+<div class="hero-meta-item">
+<strong>100%</strong>
+<span>Pro grade</span>
+</div>
+</div>
+<div class="hero-cta-row">
+<a class="btn btn-accent" href="../Product/product.html">Shop tools →</a>
+<a class="btn btn-outline" href="../about/about.html">Our story</a>
+</div>
+</div>
+<div class="hero-image">
+<div class="hero-slider">
+<img alt="Heritage Tools — 職人工具" src="https://images.unsplash.com/photo-1554825959-e9a6670d4f18?q=80&amp;w=928&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+<img src="https://media.istockphoto.com/id/1150892732/photo/retro-vintage-workshop-with-misc-tools.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=1iu0M5wvhhMyEPSRCWT53L2imwE3BLncWWVwllYKSOI="/>
+<img src="https://media.istockphoto.com/id/2162666018/photo/hand-tools-and-workbench-in-carpentry-workshop.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=l4231Txtb8Bv_CDSNZnRzZKYjKntVKEUtUcKlNwy7C0="/>
+</div>
+</div>
+</div>
+</section>
+<!-- MANIFESTO — 黑底品牌宣言 -->
+<section class="manifesto">
+<div class="manifesto-container">
+<span class="kicker">OUR PROMISE</span>
+<h2>Tools for makers.<br/>Made to last.</h2>
+<p>我們相信好工具不是消耗品，而是夥伴。從鋼材選用、工藝鍛造到品管把關，每一道都不能馬虎。<br/>因為你信任我們，我們要對得起每一次握起的重量。</p>
+</div>
+</section>
+<!-- SPECS STRIP — 4 個材質／工法規格 -->
+<section class="specs-strip">
+<div class="specs-grid">
+<div class="spec-item">
+<span class="spec-num">No.01</span>
+<h3>Forged Steel</h3>
+<p>採用鉻釩鋼一體鍛造，強度高於一般工具鋼三倍以上。</p>
+</div>
+<div class="spec-item">
+<span class="spec-num">No.02</span>
+<h3>Lifetime Care</h3>
+<p>所有手工具享終身保固，使用過程中任何故障皆可送修。</p>
+</div>
+<div class="spec-item">
+<span class="spec-num">No.03</span>
+<h3>Pro Tested</h3>
+<p>每件商品上架前皆經過實地工地測試，確認耐用度達標。</p>
+</div>
+<div class="spec-item">
+<span class="spec-num">No.04</span>
+<h3>Made in Taiwan</h3>
+<p>與台灣在地工廠合作，支持本地工藝，品質可追溯可信賴。</p>
+</div>
+</div>
+</section>
+<!-- FEATURED PRODUCTS -->
+<section class="featured-section">
+<div class="section-title">
+<h2>本月精選</h2>
+<p>FEATURED / WEEK 04</p>
+</div>
+<div class="featured-grid">
+<a class="product-card" href="../product-detail/product-detail.html">
+<div class="card-img-wrapper">
+<img alt="職人扳手 14 吋" src="https://festartool.com.tw/wp-content/uploads/2022/11/%E9%96%8B%E5%8F%A3inch_%E6%83%85%E5%A2%831-copy-1-scaled-1.jpg"/>
+</div>
+<div class="card-body">
+<span class="card-tag">HAND TOOLS / 03</span>
+<h3>職人扳手 14"</h3>
 
-                    <div class="drawer-submenu" id="drawerSubmenu">
-                        <a href="../Product/product.html" class="drawer-sublink">所有商品</a>
-                        <a href="../Product/product.html?category=hand-tools" class="drawer-sublink">手工具</a>
-                        <a href="../Product/product.html?category=power-tools" class="drawer-sublink">電動工具</a>
-                        <a href="../Product/product.html?category=workwear" class="drawer-sublink">工作配件</a>
-                        <a href="../Product/product.html?category=storage" class="drawer-sublink">收納整理</a>
-                    </div>
-                </div>
+<div class="card-footer">
+<span class="price">NT$ 1,280</span>
+<span class="view-link">View →</span>
+</div>
+</div>
+</a>
+<a class="product-card" href="../product-detail/product-detail.html">
+<div class="card-img-wrapper">
+<img alt="無刷電鑽 18V" src="https://images.unsplash.com/photo-1590635023142-73c3d34f2805?q=80&amp;w=774&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+</div>
+<div class="card-body">
+<span class="card-tag">POWER TOOLS / 07</span>
+<h3>無刷電鑽 18V</h3>
 
-                <a href="#footer" class="drawer-link">聯絡我們</a>
+<div class="card-footer">
+<span class="price">NT$ 4,580</span>
+<span class="view-link">View →</span>
+</div>
+</div>
+</a>
+<a class="product-card" href="../product-detail/product-detail.html">
+<div class="card-img-wrapper">
+<img alt="工匠帆布工作圍裙" src="https://down-tw.img.susercontent.com/file/tw-11134207-7r98y-ll84anpxr49dde.webp"/>
+</div>
+<div class="card-body">
+<span class="card-tag">WORKWEAR / 02</span>
+<h3>帆布工作圍裙</h3>
 
-                <div class="mobile-drawer-icons">
-                    <a href="#">搜尋</a>
-                    <a href="#">會員</a>
-                    <a href="#">購物車 (0)</a>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- HERO — 左右分割 -->
-    <section class="hero-section">
-        <div class="hero-container">
-            <div class="hero-content">
-                <span class="kicker">EST. 2026 — TAIWAN</span>
-                <h1>Built<br>to <span class="accent">Last.</span></h1>
-                <p>為每一位職人挑選工具，從第一次握起到傳給下一代。我們精選工匠級耐用品，從手工具到電動工具，每件都經得起時間考驗。</p>
-
-                <div class="hero-meta">
-                    <div class="hero-meta-item">
-                        <strong>10+</strong>
-                        <span>Years warranty</span>
-                    </div>
-                    <div class="hero-meta-item">
-                        <strong>200+</strong>
-                        <span>Curated tools</span>
-                    </div>
-                    <div class="hero-meta-item">
-                        <strong>100%</strong>
-                        <span>Pro grade</span>
-                    </div>
-                </div>
-
-                <div class="hero-cta-row">
-                    <a href="../Product/product.html" class="btn btn-accent">Shop tools →</a>
-                    <a href="../about/about.html" class="btn btn-outline">Our story</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="hero-slider">
-                    <img src="https://images.unsplash.com/photo-1554825959-e9a6670d4f18?q=80&w=928&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Heritage Tools — 職人工具">
-                    <img src="https://media.istockphoto.com/id/1150892732/photo/retro-vintage-workshop-with-misc-tools.jpg?s=612x612&w=0&k=20&c=1iu0M5wvhhMyEPSRCWT53L2imwE3BLncWWVwllYKSOI=">
-                    <img src="https://media.istockphoto.com/id/2162666018/photo/hand-tools-and-workbench-in-carpentry-workshop.jpg?s=612x612&w=0&k=20&c=l4231Txtb8Bv_CDSNZnRzZKYjKntVKEUtUcKlNwy7C0=">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- MANIFESTO — 黑底品牌宣言 -->
-    <section class="manifesto">
-        <div class="manifesto-container">
-            <span class="kicker">OUR PROMISE</span>
-            <h2>Tools for makers.<br>Made to last.</h2>
-            <p>我們相信好工具不是消耗品，而是夥伴。從鋼材選用、工藝鍛造到品管把關，每一道都不能馬虎。<br>因為你信任我們，我們要對得起每一次握起的重量。</p>
-        </div>
-    </section>
-
-    <!-- SPECS STRIP — 4 個材質／工法規格 -->
-    <section class="specs-strip">
-        <div class="specs-grid">
-            <div class="spec-item">
-                <span class="spec-num">No.01</span>
-                <h3>Forged Steel</h3>
-                <p>採用鉻釩鋼一體鍛造，強度高於一般工具鋼三倍以上。</p>
-            </div>
-            <div class="spec-item">
-                <span class="spec-num">No.02</span>
-                <h3>Lifetime Care</h3>
-                <p>所有手工具享終身保固，使用過程中任何故障皆可送修。</p>
-            </div>
-            <div class="spec-item">
-                <span class="spec-num">No.03</span>
-                <h3>Pro Tested</h3>
-                <p>每件商品上架前皆經過實地工地測試，確認耐用度達標。</p>
-            </div>
-            <div class="spec-item">
-                <span class="spec-num">No.04</span>
-                <h3>Made in Taiwan</h3>
-                <p>與台灣在地工廠合作，支持本地工藝，品質可追溯可信賴。</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- FEATURED PRODUCTS -->
-    <section class="featured-section">
-        <div class="section-title">
-            <h2>本月精選</h2>
-            <p>FEATURED / WEEK 04</p>
-        </div>
-        <div class="featured-grid">
-            <a href="../product-detail/product-detail.html" class="product-card">
-                <div class="card-img-wrapper">
-                    <img src="https://festartool.com.tw/wp-content/uploads/2022/11/%E9%96%8B%E5%8F%A3inch_%E6%83%85%E5%A2%831-copy-1-scaled-1.jpg" alt="職人扳手 14 吋">
-                </div>
-                <div class="card-body">
-                    <span class="card-tag">HAND TOOLS / 03</span>
-                    <h3>職人扳手 14"</h3>
-                    <p>鉻釩鋼一體鍛造，握感扎實，適用於各類重型作業。</p>
-                    <div class="card-footer">
-                        <span class="price">NT$ 1,280</span>
-                        <span class="view-link">View →</span>
-                    </div>
-                </div>
-            </a>
-            <a href="../product-detail/product-detail.html" class="product-card">
-                <div class="card-img-wrapper">
-                    <img src="https://images.unsplash.com/photo-1590635023142-73c3d34f2805?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="無刷電鑽 18V">
-                </div>
-                <div class="card-body">
-                    <span class="card-tag">POWER TOOLS / 07</span>
-                    <h3>無刷電鑽 18V</h3>
-                    <p>2.0Ah 鋰電 / 二段無段調速，適合木工、組裝、輕型施工。</p>
-                    <div class="card-footer">
-                        <span class="price">NT$ 4,580</span>
-                        <span class="view-link">View →</span>
-                    </div>
-                </div>
-            </a>
-            <a href="../product-detail/product-detail.html" class="product-card">
-                <div class="card-img-wrapper">
-                    <img src="https://down-tw.img.susercontent.com/file/tw-11134207-7r98y-ll84anpxr49dde.webp" alt="工匠帆布工作圍裙">
-                </div>
-                <div class="card-body">
-                    <span class="card-tag">WORKWEAR / 02</span>
-                    <h3>帆布工作圍裙</h3>
-                    <p>10 盎司厚磅帆布，多功能工具收納，越用越有味道。</p>
-                    <div class="card-footer">
-                        <span class="price">NT$ 1,680</span>
-                        <span class="view-link">View →</span>
-                    </div>
-                </div>
-            </a>
-        </div>
-    </section>
-
-    <!-- CATEGORY -->
-    <section class="category-section">
-        <div class="section-title">
-            <h2>商品分類</h2>
-            <p>SHOP BY CATEGORY</p>
-        </div>
-        <div class="category-grid">
-            <a href="../Product/product.html?category=hand-tools" class="category-item">
-                <img src="https://plus.unsplash.com/premium_photo-1679860703742-fefbd20244fa?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="手工具">
-                <span class="category-label">手工具</span>
-            </a>
-            <a href="../Product/product.html?category=power-tools" class="category-item">
-                <img src="https://images.unsplash.com/photo-1546827209-a218e99fdbe9?q=80&w=1730&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="電動工具">
-                <span class="category-label">電動工具</span>
-            </a>
-            <a href="../Product/product.html?category=workwear" class="category-item">
-                <img src="https://images.unsplash.com/photo-1529255848089-c4e456d166e0?q=80&w=2548&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="工作配件">
-                <span class="category-label">工作配件</span>
-            </a>
-            <a href="../Product/product.html?category=storage" class="category-item">
-                <img src="https://media.istockphoto.com/id/175743027/photo/finding-the-perfect-tool.jpg?s=612x612&w=0&k=20&c=2PvCTfAD30XfV310BHMycDEc_8lSuBQakHWM4nm7WfM=" alt="收納整理">
-                <span class="category-label">收納整理</span>
-            </a>
-        </div>
-    </section>
-
-    <footer id="footer" class="footer-main">
-        <div class="footer-top-container">
-            <div class="footer-logo-box">
-                <a href="../index/index.html" class="logo">
-                  <img src="../assets/logo/logo02.png" alt="Brand Logo">
-                </a>
-            </div>
-
-            <div class="footer-links-grid">
-                <div class="footer-column">
-                    <h4>Heritage Tools</h4>
-                    <p>為每一位職人挑選工具，傳承耐用、可修、可用一輩子的工藝精神。</p>
-                </div>
-                <div class="footer-column">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="../index/index.html">首頁</a></li>
-                        <li><a href="../about/about.html">品牌故事</a></li>
-                        <li><a href="../Product/product.html">所有商品</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h4>Social</h4>
-                    <ul>
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">Line</a></li>
-                        <li><a href="#">Facebook</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h4>Service</h4>
-                    <p>service@heritage.com</p>
-                    <p>02-1234-5678</p>
-                    <p>週一至週五 09:00 - 18:00</p>
-                </div>
-            </div>
-        </div>
-        <div class="footer-bottom">
+<div class="card-footer">
+<span class="price">NT$ 1,680</span>
+<span class="view-link">View →</span>
+</div>
+</div>
+</a>
+</div>
+</section>
+<!-- CATEGORY -->
+<section class="category-section">
+<div class="section-title">
+<h2>商品分類</h2>
+<p>SHOP BY CATEGORY</p>
+</div>
+<div class="category-grid">
+<a class="category-item" href="../Product/product.html?category=hand-tools">
+<img alt="手工具" src="https://plus.unsplash.com/premium_photo-1679860703742-fefbd20244fa?q=80&amp;w=2574&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+<span class="category-label">手工具</span>
+</a>
+<a class="category-item" href="../Product/product.html?category=power-tools">
+<img alt="電動工具" src="https://images.unsplash.com/photo-1546827209-a218e99fdbe9?q=80&amp;w=1730&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+<span class="category-label">電動工具</span>
+</a>
+<a class="category-item" href="../Product/product.html?category=workwear">
+<img alt="工作配件" src="https://images.unsplash.com/photo-1529255848089-c4e456d166e0?q=80&amp;w=2548&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+<span class="category-label">工作配件</span>
+</a>
+<a class="category-item" href="../Product/product.html?category=storage">
+<img alt="收納整理" src="https://media.istockphoto.com/id/175743027/photo/finding-the-perfect-tool.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=2PvCTfAD30XfV310BHMycDEc_8lSuBQakHWM4nm7WfM="/>
+<span class="category-label">收納整理</span>
+</a>
+</div>
+</section>
+<footer class="footer-main" id="footer">
+<div class="footer-top-container">
+<div class="footer-logo-box">
+<a class="logo" href="../index/index.html">
+<img alt="Brand Logo" src="../assets/logo/logo02.png"/>
+</a>
+</div>
+<div class="footer-links-grid">
+<div class="footer-column">
+<h4>Heritage Tools</h4>
+<p>為每一位職人挑選工具，傳承耐用、可修、可用一輩子的工藝精神。</p>
+</div>
+<div class="footer-column">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="../index/index.html">首頁</a></li>
+<li><a href="../about/about.html">品牌故事</a></li>
+<li><a href="../Product/product.html">所有商品</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h4>Social</h4>
+<ul>
+<li><a href="#">Instagram</a></li>
+<li><a href="#">Line</a></li>
+<li><a href="#">Facebook</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h4>Service</h4>
+<p>service@heritage.com</p>
+<p>02-1234-5678</p>
+<p>週一至週五 09:00 - 18:00</p>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
             © 2026 Heritage Tools. All rights reserved.
         </div>
-    </footer>
-
-    <script>
+</footer>
+<script>
         const menuToggle = document.getElementById('menuToggle');
         const mobileDrawer = document.getElementById('mobileDrawer');
         const drawerDropdownToggle = document.getElementById('drawerDropdownToggle');
@@ -295,6 +274,5 @@
             drawerSubmenu.classList.toggle('active');
         });
     </script>
-
-</body>
+<script src="../assets/js/theme-switcher.js"></script></body>
 </html>

@@ -401,3 +401,4 @@
   .specs-grid .spec-item:last-child,
   .category-grid .category-item:last-child { border-bottom: none; }
 }
+.featured-grid .product-card .card-body>p{display:none}

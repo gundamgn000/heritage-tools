@@ -545,3 +545,9 @@ h1, h2, h3, h4 {
         height: 36px;
     }
 }
+
+:root[data-theme='steel']{--color-ink:#162028;--color-charcoal:#26343e;--color-copper:#577b92;--color-copper-dark:#3f6075;--color-steel:#536673;--color-stone:#66747d;--color-paper:#edf1f2;--color-paper-dark:#dfe6e8;--color-white:#fff;}
+.theme-switcher{position:fixed;right:18px;bottom:18px;z-index:1500;display:flex;gap:4px;padding:4px;border:1px solid var(--border-line);background:rgba(245,241,235,.94);box-shadow:5px 5px 0 rgba(26,26,26,.16);backdrop-filter:blur(10px)}
+:root[data-theme='steel'] .theme-switcher{background:rgba(237,241,242,.95)}
+.theme-switcher button{min-width:54px;padding:8px 10px;border:0;background:transparent;color:var(--text-secondary);font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase}.theme-switcher button:hover{color:var(--text-primary)}.theme-switcher button.is-active{background:var(--accent);color:var(--color-white)}
+@media(max-width:768px){.theme-switcher{right:12px;bottom:12px}.theme-switcher button{min-width:48px;padding:7px 8px;font-size:9px}}
