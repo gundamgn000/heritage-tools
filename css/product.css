@@ -526,3 +526,13 @@
 body.lightbox-open{overflow:hidden}.product-lightbox{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:clamp(18px,3vh,36px) clamp(18px,3vw,48px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s ease,visibility .22s ease}.product-lightbox.active{opacity:1;visibility:visible;pointer-events:auto}.lightbox-backdrop{position:absolute;inset:0;width:100%;height:100%;border:0;background:rgba(16,16,16,.9)}.lightbox-dialog{position:relative;z-index:1;display:grid;place-items:center;width:min(1120px,calc(100vw - 96px));max-height:calc(100dvh - 72px)}.lightbox-dialog img{display:block;width:auto;max-width:100%;height:auto;max-height:calc(100dvh - 72px);object-fit:contain}.lightbox-close,.lightbox-nav{position:absolute;z-index:2;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.38);background:rgba(26,26,26,.72);color:#fff;cursor:pointer}.lightbox-close{top:0;right:0;width:42px;height:42px;font-size:28px}.lightbox-nav{top:50%;width:44px;height:44px;transform:translateY(-50%);font-size:30px}.lightbox-prev{left:0}.lightbox-next{right:0}
 @media(max-width:960px){.product-gallery{position:static}.recommend-track .product-card{flex-basis:calc((100% - var(--space-3))/2);width:calc((100% - var(--space-3))/2)}}
 @media(max-width:560px){.thumbnail-navigation{grid-template-columns:30px minmax(0,1fr) 30px;gap:6px}.thumbnail-navigation .thumbnail{flex-basis:calc((100% - 8px)/3);width:calc((100% - 8px)/3)}.thumbnail-nav{width:30px;height:30px}.recommend-carousel{display:block;overflow:hidden}.recommend-viewport{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}.recommend-viewport::-webkit-scrollbar{display:none}.recommend-track{width:max-content;gap:10px;transform:none!important}.recommend-track .product-card{flex:0 0 calc((100vw - 52px)/2);width:calc((100vw - 52px)/2);scroll-snap-align:start}.carousel-btn{display:none}.product-lightbox{padding:12px}.lightbox-dialog{width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}.lightbox-dialog img{max-height:calc(100dvh - 48px)}}
+
+
+/* =========================================
+   Quantity selector width fix
+   ========================================= */
+.quantity-selector {
+  width: fit-content;
+  align-self: flex-start;
+  flex: 0 0 auto;
+}
